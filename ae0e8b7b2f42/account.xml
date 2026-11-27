@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<account>
+  <title>My US number</title>
+  <username>iphone1</username>
+  <host>us7127460919.sip.us1.twilio.com:5061</host>
+  <transport>tls+sip:</transport>
+  <sdesIncoming>enabled</sdesIncoming>
+  <sdesOutgoing>enabled</sdesOutgoing>
+  <icm>push</icm>
+</account>
